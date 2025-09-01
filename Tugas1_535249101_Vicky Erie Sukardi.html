@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Vicky Erie Sukardi</title>
+  <style>
+    /* style halaman*/
+    body {
+      font-family: Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #eaeaea;
+      color: #000;
+      line-height: 1.6;
+    }
+
+    /* box model container */
+    .cv-container {
+      max-width: 950px;
+      margin: 25px auto;
+      padding: 22px;
+      background-color: #fff; 
+      border: 1px solid #000;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    hr {
+      margin: 15px 0;
+      border: 1.5px solid #000;
+    }
+
+    /* flexbox */
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .sidebar {
+      flex: 1;
+      max-width: 270px;
+    }
+
+    .main-content {
+      flex: 2;
+    }
+
+    section {
+      margin-bottom: 18px;
+    }
+
+    section h2 {
+      font-size: 17px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 3px;
+    }
+
+    .biodata p {
+      margin: 5px 0;
+    }
+
+    /* Media (responsive)  */
+    @media (max-width: 768px) {
+      .row {
+        flex-direction: column;
+      }
+      .sidebar, .main-content {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <h1>Vicky Erie Sukardi</h1>
+    <p>Email: <b>vickyerie111@gmail.com</b> | Telepon: <b>081390665243</b></p>
+    <hr>
+
+    <div class="row">
+      <!-- Biodata -->
+      <div class="sidebar">
+        <section class="biodata">
+          <h2>Biodata Diri</h2>
+          <p><b>NIM:</b> 535249101</p>
+          <p><b>Tempat, Tanggal Lahir:</b> Jakarta, 29 September</p>
+          <p><b>Jurusan:</b> Teknik Informatika</p>
+          <p><b>Kelas:</b> TI A 2024</p>
+          <p><b>Agama:</b> Islam</p>
+          <p><b>Email:</b> vickyerie111@gmail.com</p>
+          <p><b>Telepon:</b> 081390665243</p>
+        </section>
+      </div>
+
+      <!-- Konten -->
+      <div class="main-content">
+        <section>
+          <h2>Profil</h2>
+          <p>
+            Saya adalah mahasiswa aktif di Universitas Tarumanegara, Program Studi Teknik Informatika angkatan 2024. 
+            Memiliki ketertarikan pada bidang pengembangan aplikasi web dan pemanfaatan data. 
+            Senang mempelajari hal-hal baru di dunia teknologi serta terbiasa berkolaborasi dalam pekerjaan kelompok.
+          </p>
+        </section>
+
+        <section>
+          <h2>Pendidikan</h2>
+          <p><b>Universitas Tarumanegara</b> Teknik Informatika (2024 - Sekarang)</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
